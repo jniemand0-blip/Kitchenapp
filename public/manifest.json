@@ -1,0 +1,6 @@
+{
+  "name": "Kitchen App",
+  "short_name": "Kitchen",
+  "start_url": ".",
+  "display": "standalone"
+}
